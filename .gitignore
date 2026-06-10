@@ -1,0 +1,10 @@
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Obsidian session state (keep shared config, ignore per-machine state)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# OS noise
+.DS_Store
+Thumbs.db
